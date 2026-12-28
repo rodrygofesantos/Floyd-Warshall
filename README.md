@@ -38,3 +38,9 @@ python floyd-warshall.py
 ---
 
 Desenvolvido para fins educacionais por Rodrigo e adaptado para uso demonstrativo em disciplinas de Grafos e Análise de Algoritmos.
+
+---
+
+### Continue na trilha
+
+Este repositório faz parte da trilha **Teoria dos Grafos**. Veja todas as trilhas no [perfil do Prof. Rodrigo Fernandes dos Santos](https://github.com/rodrygofesantos).
