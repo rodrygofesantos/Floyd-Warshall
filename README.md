@@ -30,7 +30,7 @@ Ao final, a matriz representa os menores caminhos entre todos os pares.
 ## Como executar
 
 ```bash
-python floyd_warshall.py
+python floyd-warshall.py
 ```
 
 > Certifique-se de que está utilizando Python 3.
